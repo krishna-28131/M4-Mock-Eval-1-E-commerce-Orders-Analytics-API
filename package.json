@@ -1,0 +1,24 @@
+{
+  "name": "m4-mock-eval-1-e-commerce-orders-analytics-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krishna-28131/M4-Mock-Eval-1-E-commerce-Orders-Analytics-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/krishna-28131/M4-Mock-Eval-1-E-commerce-Orders-Analytics-API/issues"
+  },
+  "homepage": "https://github.com/krishna-28131/M4-Mock-Eval-1-E-commerce-Orders-Analytics-API#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
